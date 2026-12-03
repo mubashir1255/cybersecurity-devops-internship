@@ -1,0 +1,2 @@
+# Runs the health check every 30 minutes (tested at */2 first)
+*/30 * * * * /home/mubashir/week-03/health-check.sh >/dev/null 2>&1
