@@ -41,6 +41,10 @@ check_load() {
   log "INFO  Load average (1 min): $load on $cores CPU core(s)"
 }
 
+check_uptime() {
+  log "INFO  Uptime: $(uptime -p)"
+}
+
 check_services() {
   for svc in "${SERVICES[@]}"; do
     if systemctl is-active --quiet "$svc"; then
@@ -56,6 +60,7 @@ log "===== Health check on $(hostname) ====="
 check_disk
 check_memory
 check_load
+check_uptime
 check_services
 if [ "$STATUS" -eq 0 ]; then
   log "RESULT: system healthy"
