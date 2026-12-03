@@ -1,1 +1,6 @@
+# Never commit secrets, logs or packet captures
+*.env
+*.log
+*.pcap
+*.pcapng
 week-02/screenshots/_rejected/
