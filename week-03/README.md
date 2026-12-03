@@ -56,3 +56,33 @@
 | 04a | `04a-crontab-installed.png` | Crontab installed (`crontab -l`) |
 | 04b | `04b-crontab-nano.png` | Cron line in the crontab file |
 | 05 | `05-cron-automatic-runs.png` | Two automatic runs, 2 minutes apart |
+
+---
+
+## Day 2 — Git: commits, branches, merges and .gitignore
+
+**Roadmap day:** Tuesday 1 Dec 2026 · **Completed:** 3 Dec 2026 · **Status:** Complete
+**Machine:** Zorin OS laptop, Git 2.43.0 · practice repo `~/git-practice` + this repo
+
+### Tasks completed
+
+| Task | Command | Result |
+|---|---|---|
+| Configured Git | `git config --global user.name / user.email / init.defaultBranch main` | Default branch `main` |
+| First commits | `git init`, `git add`, `git commit`, `git diff` | `a4b4df6 Add README`, `8c56f61 Describe the purpose of the repo` |
+| Branch and merge | `git switch -c feature/add-notes`, `git merge` | Fast-forward to `977d8e1` |
+| Merge conflict | Same line changed on `main` and `feature/title-a` | `CONFLICT (content)`, resolved in merge commit `9ee66af` |
+| .gitignore | `*.env`, `*.log`, `*.pcap`, `*.pcapng` | `git add .` left secrets and logs untracked; `git check-ignore -v` confirms |
+| Real repo feature branch | `feature/health-check-uptime` | `4f46795` .gitignore, `d967717` uptime check |
+| Merge and push | `git merge`, `git push`, `git branch -d` | `d001bf5..d967717` pushed |
+| Tested on Ubuntu | `scp` + `ssh ubuntu '~/week-03/health-check.sh'` | `INFO Uptime: up 1 hour, 6 minutes`; system healthy |
+
+### What I learned
+
+- Working folder → `git add` → staging → `git commit` → history.
+- Branches keep work off `main` until ready; a fast-forward merge just moves `main` forward.
+- Conflicts: keep the right text, delete the `<<<<<<<` / `=======` / `>>>>>>>` markers, then add and commit.
+- `.gitignore` only blocks new files; a committed secret stays in history and must be changed.
+- Run `git status` before `git add .` — it caught a stray file (`cript"`) from a broken paste.
+
+Screenshots: `screenshots/day2/01` to `15`, in lab order.
