@@ -2,8 +2,8 @@
 # health-check.sh — checks disk, memory, load and key services
 # Author: Mubashir Fayyaz · DPO Internship Week 3
 
-DISK_LIMIT=80
-MEM_LIMIT=80
+DISK_LIMIT=${DISK_LIMIT:-80}
+MEM_LIMIT=${MEM_LIMIT:-80}
 SERVICES=("ssh" "nginx" "vsftpd")
 LOG_FILE="$HOME/health-check.log"
 STATUS=0
