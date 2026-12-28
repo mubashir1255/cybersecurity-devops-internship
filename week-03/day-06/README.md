@@ -27,3 +27,16 @@ python3 -m unittest -v
 
 The tests cover counting failures, including an IP that meets the threshold
 exactly, and producing no output when no IP qualifies.
+
+## Screenshot evidence
+
+- [01 threshold test](screenshots/01-threshold-test.webp)
+- [02 cli tests](screenshots/02-cli-tests.webp)
+- [03 readme](screenshots/03-readme.webp)
+- [04 checkout guard](screenshots/04-checkout-guard.webp)
+- [05 feature branch push](screenshots/05-feature-branch-push.webp)
+- [06 pull request](screenshots/06-pull-request.webp)
+- [07 review requested](screenshots/07-review-requested.webp)
+- [08 pr merged](screenshots/08-pr-merged.webp)
+
+The four project files reached `main` through [PR #6](https://github.com/mubashir1255/cybersecurity-devops-internship/pull/6). GitHub recorded a collaborator review comment before the merge.

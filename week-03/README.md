@@ -86,3 +86,11 @@
 - Run `git status` before `git add .` — it caught a stray file (`cript"`) from a broken paste.
 
 Screenshots: `screenshots/day2/01` to `15`, in lab order.
+
+## Day 5 — Python for Ops and Security
+
+[Lab files, commands and evidence](day-05/README.md)
+
+## Day 6 — Failed SSH Login Analyzer
+
+[Mini-project, CLI tests and review evidence](day-06/README.md)
